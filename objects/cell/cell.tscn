@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://buuygdwyfr8jc"]
+
+[ext_resource type="Texture2D" uid="uid://du64xffdrwq0s" path="res://assets/cell.png" id="1_5h11f"]
+[ext_resource type="Script" path="res://objects/cell/cell.gd" id="1_ruais"]
+
+[node name="Cell" type="Sprite2D"]
+texture = ExtResource("1_5h11f")
+script = ExtResource("1_ruais")

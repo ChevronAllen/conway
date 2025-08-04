@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b60hcxuon0x73"]
+
+[ext_resource type="Script" path="res://objects/simulator/simulator.gd" id="1_ra8js"]
+
+[node name="Simulator" type="Node2D"]
+script = ExtResource("1_ra8js")

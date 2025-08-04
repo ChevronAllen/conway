@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://13lmfhj5bont"]
+
+[ext_resource type="PackedScene" uid="uid://b60hcxuon0x73" path="res://objects/simulator/simulator.tscn" id="1_3dqur"]
+[ext_resource type="Texture2D" uid="uid://dtwpc6mjs2lvo" path="res://assets/seed.png" id="2_jwt18"]
+
+[node name="MainScene" type="Node2D"]
+
+[node name="Simulator" parent="." instance=ExtResource("1_3dqur")]
+size = null
+cell_size = 5
+sim_speed = 5
+seed_threshold = null
+seed_image = ExtResource("2_jwt18")
